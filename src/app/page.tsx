@@ -47,7 +47,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroCarouselLogo
       logoText="Black Scorpio Classic"
-      description="Experience the legendary Black Scorpio Classic. Rent with premium comfort, safety, and unmatched power for your next journey."
+      description="Experience the legendary Black Scorpio Classic, specifically engineered for adventure-ready performance. Rent now to conquer any terrain with premium comfort, safety, and unmatched power."
       buttons={[
         {
           text: "Book Now",          href: "#products"},
