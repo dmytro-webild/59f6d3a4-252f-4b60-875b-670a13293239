@@ -64,7 +64,7 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/bohemian-personalities-going-adventure-together_23-2149623204.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/bohemian-personalities-going-adventure-together_23-2149623204.jpg?_wi=1",
           imageAlt: "Black Scorpio Classic Front",
         },
         {
@@ -130,7 +130,7 @@ export default function LandingPage() {
           name: "Daily Classic",
           price: "$120/day",
           variant: "Standard",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sexy-fashion-blond-girl-model-with-bright-makeup-curly-hairstyle-retro-style-sitting-old-car_158538-9275.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sexy-fashion-blond-girl-model-with-bright-makeup-curly-hairstyle-retro-style-sitting-old-car_158538-9275.jpg?_wi=1",
         },
         {
           id: "p2",
@@ -228,7 +228,7 @@ export default function LandingPage() {
           quote: "The Black Scorpio Classic was in perfect condition. Drive was smooth and powerful.",
           tag: "Classic Drive",
           avatarSrc: "http://img.b2bpic.net/free-photo/very-good-smiling-brunette-woman-shows-ok-okay-hand-sign-looking-satisfied-recommend-great-deal-pleased-with-quality-standing-white-background_176420-46695.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/bohemian-personalities-going-adventure-together_23-2149623204.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/bohemian-personalities-going-adventure-together_23-2149623204.jpg?_wi=2",
           imageAlt: "smiling happy client suv rental",
         },
         {
@@ -272,7 +272,7 @@ export default function LandingPage() {
           quote: "Exceptional service from start to finish. I'll be back soon.",
           tag: "Long Trip",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-bearded-man-carrying-backpack-holding-map-standing-near-railing_23-2148203131.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sexy-fashion-blond-girl-model-with-bright-makeup-curly-hairstyle-retro-style-sitting-old-car_158538-9275.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sexy-fashion-blond-girl-model-with-bright-makeup-curly-hairstyle-retro-style-sitting-old-car_158538-9275.jpg?_wi=2",
           imageAlt: "smiling happy client suv rental",
         },
       ]}
